@@ -4,6 +4,8 @@
 
 ## 발표 파일
 
+**[제출용 ZIP 전체 다운로드 (83.8 MiB)](https://github.com/jiwonpark01/reforcement-Termproject-ex/raw/refs/heads/main/presentation/RL_Project_박지원.zip)** — PPT, 무편집 주행 영상, 코드, 학습 모델 5개 포함
+
 **[PPT와 전체 주행 영상 내려받기](presentation/README.md)** · [시연 실행 안내](talk.md#시연-직전)
 
 ## 발표 직전 읽는 순서
