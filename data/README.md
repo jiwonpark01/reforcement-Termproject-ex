@@ -8,3 +8,5 @@
 - [기본과 추가 학습](exp27.csv) — cohort의 old와 new가 각각 50회다. location은 허들 낙상 번호로 0은 해당 없음이다. contact와 ms는 첫 번째 허들 기준이다. 전체 주행의 낙상 여부는 reason이 fell인지 확인한다.
 
 저장소 루트에서 `python3 data/check.py`를 실행하면 표에 쓰인 핵심 집계를 다시 확인할 수 있다. 외부 패키지는 필요 없다.
+
+[학습 보상](rewards.csv)은 공통 출발점 이후 기본 정책의 갱신 500회와 EXP27의 추가 갱신 1,500회에서 TensorBoard의 Train/mean_reward를 순서대로 추출했다. [그래프](../figures/learning.png)는 재개 지점에서 이동평균 계산을 다시 시작한다.
